@@ -1,7 +1,14 @@
 
 <h1> Amigo Secreto </h1>
 
+
 Este es un proyecto que permite agregar los nombres de amigos en una lista e ir sorteando aleatoriamente para determinar el **amigo secreto**, evitando repeticiones hasta que todos hayan sido elegidos.
+
+---
+
+
+
+<img width="1062" height="791" alt="Screenshot 2025-09-02 at 19 29 04" src="https://github.com/user-attachments/assets/785b9d33-73f7-49eb-8787-f01fea346d7f" />
 
 ---
 
@@ -16,7 +23,7 @@ Este es un proyecto que permite agregar los nombres de amigos en una lista e ir 
 
 ---
 
-## Funcionalidades
+## :hammer: Funcionalidades
 
 - Agregar amigos a una lista desde un campo de entrada.
 - Validación de la entrada: no se admite campos vacios.
@@ -36,14 +43,6 @@ Este es un proyecto que permite agregar los nombres de amigos en una lista e ir 
 └── assets/      # Imágenes y recursos
 
 ````
-
----
-
-## Vista previa
-
-<img width="1062" height="791" alt="Screenshot 2025-09-02 at 19 29 04" src="https://github.com/user-attachments/assets/785b9d33-73f7-49eb-8787-f01fea346d7f" />
-
-
 
 ---
 
